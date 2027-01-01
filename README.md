@@ -71,37 +71,37 @@ The global workplace and workforce analytics market is valued at approximately *
 
 
 
-- **[Super Productivity](https://github.com/johannesjo/super-productivity)** [![GitHub stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers)  
+- **[Super Productivity](https://github.com/johannesjo/super-productivity)** [![GitHub_Stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers)  
 
   **Open-source personal task manager, timeboxer, and Pomodoro timer**—integrates locally with Jira, GitHub, and GitLab with built-in break reminders and distraction tracking. **Best for**: developers and knowledge workers wanting local-first productivity and time management.
 
 
 
-- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
+- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub_Stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
 
   **Privacy-first, automatic open-source time tracker**—monitors app and window usage locally with extensible watchers; all data stays on your machine. **Best for**: individuals and teams wanting automatic activity capture without cloud surveillance—accepting that it is personal productivity tracking, not team analytics with centralized reporting.
 
 
 
-- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
 
   **Modern open-source time-tracking and workspace management platform**—self-hosted with Docker and PostgreSQL, offering clean client management, billable rates, and project reporting. **Best for**: freelancers, agencies, and teams wanting a modern self-hosted alternative to commercial trackers.
 
 
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
 
   **Established open-source web-based time tracker**—multi-user timesheets, granular permission controls, extensible plugins, and client billing reports. **Best for**: organizations needing battle-tested self-hosted timesheets and invoicing.
 
 
 
-- **[Wakapi](https://github.com/muety/wakapi)** [![GitHub stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
+- **[Wakapi](https://github.com/muety/wakapi)** [![GitHub_Stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
 
   **Open-source automated time tracking**—tracks time spent on tasks and projects with customizable categories; suitable for individuals and teams. **Best for**: developers wanting automatic coding-time tracking—accepting that it is focused on coding activity, not general workspace analytics.
 
 
 
-- **[hiday](https://github.com/onja-org/hi-day)** [![GitHub stars](https://img.shields.io/github/stars/onja-org/hi-day?style=social&color=white)](https://github.com/onja-org/hi-day/stargazers)  
+- **[hiday](https://github.com/onja-org/hi-day)** [![GitHub_Stars](https://img.shields.io/github/stars/onja-org/hi-day?style=social&color=white)](https://github.com/onja-org/hi-day/stargazers)  
 
   **Open-source time-tracking and productivity-monitoring app for distributed teams**—AGPL-3.0, self-hosted free for any team size. **Architecture**: pnpm monorepo with NestJS/PostgreSQL backend, Next.js frontend, and Electron desktop agent for timer, idle detection, app and screenshot capture. **Transparency-first**: admins choose what gets collected, people are told about it, and nothing is tracked in secret. **Best for**: teams wanting transparent, self-hosted monitoring with timesheets and reports—accepting that payroll and client invoicing are still planned.
 
