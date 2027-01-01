@@ -1,6 +1,14 @@
-# Awesome-Workspace-Analytics
+![Awesome Workspace Analytics Banner](assets/banner.svg)
 
-## Top Workspace Analytics Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 📊 Awesome Workspace Analytics
+
+## 🚀 Top Workspace Analytics, Productivity Intelligence & Time-Tracking Ecosystem
 
 
 
@@ -28,95 +36,80 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
 
 
-- **[Microsoft Viva Insights](https://www.microsoft.com/en-us/microsoft-viva/insights)**  
+## 📊 Sector Overview & Market Dynamics
 
-  **Workplace analytics within Microsoft Viva**—surfaces collaboration patterns, focus time, and wellbeing signals from Microsoft 365 metadata. **Best for**: Microsoft 365 organizations wanting productivity insights integrated with Teams and Outlook—accepting that insights are only as good as the underlying M365 usage.
+The global workplace and workforce analytics market is valued at approximately **$2.5B–$2.9B** (2025–2026) and growing at a **13%–15.8% CAGR**, driven by hybrid work optimization, AI-powered productivity insights, and compliance requirements. The market is **moderately concentrated** at the enterprise layer—where major HCM and collaboration suites like Microsoft and Salesforce bundle native analytics—while remaining **fragmented** across specialized employee monitoring, time-tracking, and behavioral analytics vendors.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[ActivTrak](https://www.activtrak.com/)**  
-
-  **Employee monitoring and productivity analytics**—tracks application usage, website activity, and idle time; provides productivity trends and team comparisons. **Best for**: organizations wanting visibility into workforce activity—accepting that monitoring raises privacy and trust considerations.
-
-
-
-- **[Teramind](https://www.teramind.co/)**  
-
-  **Insider risk management and employee monitoring**—captures screens, keystrokes, and application usage with behavioral analytics and DLP. **Best for**: security-focused organizations needing monitoring with insider threat detection.
-
-
-
-- **[Hubstaff](https://hubstaff.com/)**  
-
-  **Time tracking with activity monitoring**—screenshots, app/URL tracking, and project budgets for remote teams. **Best for**: remote teams wanting productivity oversight with time tracking.
+| Platform | Focus & Best For | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Rev / Val) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Viva Insights](https://www.microsoft.com/en-us/microsoft-viva/insights)** | Workplace collaboration analytics from M365 metadata. **Best for:** Microsoft 365 orgs wanting Teams/Outlook productivity & wellbeing insights. | **$4/user/mo** (annual, standalone) | Personal Insights free in M365; 30-day admin trial for manager/leader features | **$3T+ market cap** (Microsoft) |
+| **[Tableau](https://www.tableau.com/)** | Visual analytics & BI dashboards for workspace data warehouses. **Best for:** Enterprises wanting custom dashboards on top of workplace data. | **$15/user/mo** (Viewer, billed annually) | 14-day Tableau Cloud trial; Tableau Public free (public workbooks, 15M-row limit) | **~$38B rev** (Salesforce; $15.7B acq.) |
+| **[Pendo](https://www.pendo.io/)** | Product analytics & in-app guidance for user adoption. **Best for:** Product teams wanting behavioral analytics (not employee monitoring). | **~$15,000/yr** (est. Base; quote-based) | Free forever up to **500 MAUs**, 12-mo UI history, no 3rd-party integrations | **$2.6B valuation** |
+| **[Mixpanel](https://mixpanel.com/)** | Event tracking, funnels, and retention for digital products. **Best for:** Product teams analyzing user behavior (not workplace monitoring). | **$24/mo** (Growth, scales by events) | Free forever up to **1M events/mo**, unlimited seats, 10k session replays/mo | **$1.05B valuation** (~$210M ARR) |
+| **[Hubstaff](https://hubstaff.com/)** | Time tracking with screenshots, app/URL tracking, and budgets. **Best for:** Remote teams needing time tracking with activity oversight. | **$4.99/user/mo** (Starter, annual) | 14-day free trial, full features, no CC required | **~$490M est. val** (~$33M ARR) |
+| **[ActivTrak](https://www.activtrak.com/)** | Employee monitoring, app/web usage, and productivity trends. **Best for:** Orgs wanting workforce activity visibility & team comparisons. | **$10/user/mo** (billed annually) | Free forever up to **3 users**, 30-day data history, no exports | **>$50M ARR** |
+| **[Time Doctor](https://www.timedoctor.com/)** | Time tracking, screenshots, and payroll integrations. **Best for:** Distributed teams needing detailed activity visibility & attendance. | **$6.67/user/mo** (Basic, annual) | 14-day free trial, Premium features, no CC required | **$35M–$61M est. rev** |
+| **[Teramind](https://www.teramind.co/)** | Insider risk management, DLP, keystrokes, and screen capture. **Best for:** Security-focused orgs needing insider threat detection. | **$14/seat/mo** (Starter, annual, 5-seat min) | 7-day cloud trial (14-day on-prem), max **5 seats**, full DLP features | **~$16M est. rev** |
 
 
 
-- **[Time Doctor](https://www.timedoctor.com/)**  
-
-  **Time tracking and productivity monitoring**—screenshots, app/URL tracking, and payroll integrations. **Best for**: distributed teams needing detailed activity visibility.
+## 🛠️ Open-Source GitHub Projects
 
 
 
-- **[Pendo](https://www.pendo.io/)**  
+- **[Super Productivity](https://github.com/johannesjo/super-productivity)** [![GitHub stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers)  
 
-  **Product analytics and in-app guidance**—tracks user behavior within applications to improve adoption and onboarding. **Best for**: product teams wanting behavioral analytics—not employee monitoring.
-
-
-
-- **[Mixpanel](https://mixpanel.com/)**  
-
-  **Product analytics**—event tracking, funnels, and retention analysis for digital products. **Best for**: product teams analyzing user behavior—not workplace monitoring.
+  **Open-source personal task manager, timeboxer, and Pomodoro timer**—integrates locally with Jira, GitHub, and GitLab with built-in break reminders and distraction tracking. **Best for**: developers and knowledge workers wanting local-first productivity and time management.
 
 
 
-- **[Tableau](https://www.tableau.com/)**  
+- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
 
-  **Visual analytics platform**—can visualize workspace analytics data from warehouses. **Best for**: organizations wanting dashboards on top of collected workplace data.
-
-
-
-## Open-Source GitHub Projects
+  **Privacy-first, automatic open-source time tracker**—monitors app and window usage locally with extensible watchers; all data stays on your machine. **Best for**: individuals and teams wanting automatic activity capture without cloud surveillance—accepting that it is personal productivity tracking, not team analytics with centralized reporting.
 
 
 
-- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)**  
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
 
-  **Privacy-first, automatic open-source time tracker**—monitors app and window usage locally with extensible watchers; all data stays on your machine . **Best for**: individuals and teams wanting automatic activity capture without cloud surveillance—accepting that it is personal productivity tracking, not team analytics with centralized reporting.
+  **Modern open-source time-tracking and workspace management platform**—self-hosted with Docker and PostgreSQL, offering clean client management, billable rates, and project reporting. **Best for**: freelancers, agencies, and teams wanting a modern self-hosted alternative to commercial trackers.
 
 
 
-- **[hiday](https://github.com/onja-org/hi-day)**  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
 
-  **Open-source time-tracking and productivity-monitoring app for distributed teams**—AGPL-3.0, self-hosted free for any team size . **Architecture**: pnpm monorepo with NestJS/PostgreSQL backend, Next.js frontend, and Electron desktop agent for timer, idle detection, app and screenshot capture . **Transparency-first**: admins choose what gets collected, people are told about it, and nothing is tracked in secret . **Best for**: teams wanting transparent, self-hosted monitoring with timesheets and reports—accepting that payroll and client invoicing are still planned.
+  **Established open-source web-based time tracker**—multi-user timesheets, granular permission controls, extensible plugins, and client billing reports. **Best for**: organizations needing battle-tested self-hosted timesheets and invoicing.
+
+
+
+- **[Wakapi](https://github.com/muety/wakapi)** [![GitHub stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
+
+  **Open-source automated time tracking**—tracks time spent on tasks and projects with customizable categories; suitable for individuals and teams. **Best for**: developers wanting automatic coding-time tracking—accepting that it is focused on coding activity, not general workspace analytics.
+
+
+
+- **[hiday](https://github.com/onja-org/hi-day)** [![GitHub stars](https://img.shields.io/github/stars/onja-org/hi-day?style=social&color=white)](https://github.com/onja-org/hi-day/stargazers)  
+
+  **Open-source time-tracking and productivity-monitoring app for distributed teams**—AGPL-3.0, self-hosted free for any team size. **Architecture**: pnpm monorepo with NestJS/PostgreSQL backend, Next.js frontend, and Electron desktop agent for timer, idle detection, app and screenshot capture. **Transparency-first**: admins choose what gets collected, people are told about it, and nothing is tracked in secret. **Best for**: teams wanting transparent, self-hosted monitoring with timesheets and reports—accepting that payroll and client invoicing are still planned.
 
 
 
 - **[TraceCLI](https://pypi.org/project/tracecli/)**  
 
-  **Privacy-first, AI-powered activity tracker and productivity coach**—lives in your terminal; all data stored locally in `~/.tracecli/trace.db` . **Features**: GitHub-style productivity heatmap, focus mode with distraction detection, AI insights and natural-language queries ("What was my most used app on Monday?"), configurable productive/distraction rules . **Best for**: developers and CLI users wanting personal productivity analytics—accepting that it is a personal tool, not team analytics.
-
-
-
-- **[Wakapi](https://github.com/muety/wakapi)**  
-
-  **Open-source automated time tracking**—tracks time spent on tasks and projects with customizable categories; suitable for individuals and teams . **Best for**: developers wanting automatic coding-time tracking—accepting that it is focused on coding activity, not general workspace analytics.
+  **Privacy-first, AI-powered activity tracker and productivity coach**—lives in your terminal; all data stored locally in `~/.tracecli/trace.db`. **Features**: GitHub-style productivity heatmap, focus mode with distraction detection, AI insights and natural-language queries ("What was my most used app on Monday?"), configurable productive/distraction rules. **Best for**: developers and CLI users wanting personal productivity analytics—accepting that it is a personal tool, not team analytics.
 
 
 
@@ -138,7 +131,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -156,7 +149,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -176,6 +169,16 @@ Star the repo if you find it useful!
 
 
 
-**Made for HR leaders, people-ops teams, and IT administrators evaluating workspace analytics and employee productivity infrastructure.**  
+**Made for HR leaders, people-ops teams, and IT administrators evaluating workspace analytics, workforce productivity intelligence, and employee monitoring infrastructure.**  
 
 Let's make workspace analytics choices more open, privacy-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workspace-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workspace-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Workspace Analytics**! If you find this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing** the repository with your team.
+
+[![Buy Me A Coffee / Sponsor](https://img.shields.io/badge/Sponsor-ishandutta2007-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
