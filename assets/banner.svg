@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle animated background grid & bars -->
+  <g opacity="0.55">
+    <rect x="820" y="180" width="36" height="100" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="100;135;100" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="180;145;180" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="875" y="140" width="36" height="140" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="140;105;140" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="140;175;140" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="930" y="110" width="36" height="170" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="170;200;170" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="110;80;110" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="985" y="155" width="36" height="125" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="125;165;125" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="155;115;155" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1040" y="95" width="36" height="185" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="185;145;185" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="95;135;95" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1095" y="130" width="36" height="150" rx="6" fill="url(#barGrad)">
+      <animate attributeName="height" values="150;180;150" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;100;130" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Floating accent pills in background -->
+  <g opacity="0.3">
+    <circle cx="1050" cy="65" r="18" fill="#38bdf8">
+      <animate attributeName="cy" values="65;55;65" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="85" r="10" fill="#c084fc">
+      <animate attributeName="cy" values="85;95;85" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (highest paint order) -->
+  <g>
+    <rect x="64" y="76" width="84" height="6" rx="3" fill="url(#accentGrad)"/>
+    <text x="64" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Workspace Analytics
+    </text>
+    <text x="64" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Productivity Intelligence Tools
+    </text>
+    <g transform="translate(64, 210)">
+      <rect x="0" y="0" width="165" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="82.5" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#38bdf8" text-anchor="middle">Workforce Analytics</text>
+
+      <rect x="178" y="0" width="145" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+      <text x="250.5" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#818cf8" text-anchor="middle">Time Tracking</text>
+
+      <rect x="336" y="0" width="165" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-width="1"/>
+      <text x="418.5" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#c084fc" text-anchor="middle">Self-Hosted &amp; OSS</text>
+    </g>
+  </g>
+</svg>
